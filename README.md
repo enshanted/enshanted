@@ -3,18 +3,17 @@
 <tr>
 <td align="center">
 
-# ୨୧ Hi, I'm Shan ୨୧
+<h1>୨୧ Hi, I'm Shan ୨୧</h1>
 
-🎀 *First-year Computer Science and Software Engineering student* 🎀
+<p>🎀 <em>First-year Computer Science and Software Engineering student</em> 🎀</p>
 
-˚₊‧꒰ა creating with code, inspired by art ໒꒱‧₊˚
+<p>˚₊‧꒰ა creating with code, inspired by art ໒꒱‧₊˚</p>
 
 </td>
 </tr>
 </table>
 
-♡ ─────────────── ୨୧ ─────────────── ♡
-
+<p>♡ ─────────────── ୨୧ ─────────────── ♡</p>
 </div>
 
 ### ♡ A little about me
@@ -40,10 +39,10 @@ I started learning programming at 12 and have since built several full-stack pro
 ୨୧ Building projects and learning by doing  
 ୨୧ Growing my skills as a full-stack developer  
 
-♡ ─────────────── ୨୧ ─────────────── ♡
-
 <div align="center">
-### ✧ Let’s connect
+
+<p>♡ ─────────────── ୨୧ ─────────────── ♡</p>
+<h3>✧ Let’s connect</h3>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-B85C83?style=for-the-badge&logo=googlechrome&logoColor=white)](YOUR_PORTFOLIO_LINK)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-B85C83?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shannalyn-faylogna-0134aa425/)
@@ -52,6 +51,6 @@ I started learning programming at 12 and have since built several full-stack pro
 
 <br>
 
-˚₊‧꒰ა made with curiosity, creativity & a little pink ໒꒱‧₊˚
+<p>˚₊‧꒰ა made with curiosity, creativity & a little pink ໒꒱‧₊˚</p>
 
 </div>
