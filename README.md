@@ -46,7 +46,7 @@ I started learning programming at 12 and have since built several full-stack pro
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-B85C83?style=for-the-badge&logo=googlechrome&logoColor=white)](YOUR_PORTFOLIO_LINK)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-B85C83?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shannalyn-faylogna-0134aa425/)
-[![Email](https://img.shields.io/badge/Email-B85C83?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shannalynfaylogna@gmail.com)
+[![Email](https://img.shields.io/badge/Email-B85C83?style=for-the-badge&logo=gmail&logoColor=white)](shannalynfaylogna@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-B85C83?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/enshanted_/)
 
 <br>
