@@ -1,16 +1,57 @@
-## Hi there 👋
+<div align="center">
+<table>
+<tr>
+<td align="center">
 
-<!--
-**enshanted/enshanted** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# ୨୧ Hi, I'm Shan ୨୧
 
-Here are some ideas to get you started:
+🎀 *First-year Computer Science and Software Engineering student* 🎀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+˚₊‧꒰ა creating with code, inspired by art ໒꒱‧₊˚
+
+</td>
+</tr>
+</table>
+
+♡ ─────────────── ୨୧ ─────────────── ♡
+
+</div>
+
+### ♡ A little about me
+
+I started learning programming at 12 and have since built several full-stack projects. I’m drawn to full-stack development because I enjoy designing the GUI and exploring the logic behind the scenes. With art as one of my interests, I love bringing creativity and care to the interfaces I make.
+
+### ✿ Languages in my little toolkit
+
+<div align="center">
+
+![HTML](https://img.shields.io/badge/HTML-f4a6c1?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-e889b5?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-db6b9a?style=for-the-badge&logo=javascript&logoColor=white)
+
+![C++](https://img.shields.io/badge/C%2B%2B-c75d8d?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-b94e7b?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-ab426e?style=for-the-badge&logo=c&logoColor=white)
+
+</div>
+
+### ♡ Currently
+
+୨୧ Building projects and learning by doing  
+୨୧ Growing my skills as a full-stack developer  
+
+♡ ─────────────── ୨୧ ─────────────── ♡
+
+<div align="center">
+### ✧ Let’s connect
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-B85C83?style=for-the-badge&logo=googlechrome&logoColor=white)](YOUR_PORTFOLIO_LINK)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-B85C83?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shannalyn-faylogna-0134aa425/)
+[![Email](https://img.shields.io/badge/Email-B85C83?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shannalynfaylogna@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-B85C83?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/enshanted_/)
+
+<br>
+
+˚₊‧꒰ა made with curiosity, creativity & a little pink ໒꒱‧₊˚
+
+</div>
