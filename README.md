@@ -28,9 +28,10 @@ I started learning programming at 12 and have since built several full-stack pro
 ![CSS](https://img.shields.io/badge/CSS-e889b5?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-db6b9a?style=for-the-badge&logo=javascript&logoColor=white)
 
+![C](https://img.shields.io/badge/C-ab426e?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-c75d8d?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-b94e7b?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-ab426e?style=for-the-badge&logo=c&logoColor=white)
+
 
 </div>
 
