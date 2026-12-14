@@ -7,7 +7,7 @@
 
 <p>🎀 <em>First-year Computer Science and Software Engineering student</em> 🎀</p>
 
-<p>˚₊‧꒰ა creating with code, inspired by art ໒꒱‧₊˚</p>
+<p>˚₊‧꒰ა mixing programming & art ໒꒱‧₊˚</p>
 
 </td>
 </tr>
